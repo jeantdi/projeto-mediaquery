@@ -1,0 +1,22 @@
+@charset "UTF-8";
+
+/* Config gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+html, body {
+    width: 100vw;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #233eff;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+h1, h2, h3, h4, h5, h6 {
+    color: white;
+    text-shadow: 3px 3px 0px #050e50;
+    padding: 10px;
+}
